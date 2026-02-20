@@ -1,5 +1,8 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function greet(name) {
     return "Hello," + name;
 }
-var msg = greet(123);
+const msg = greet("TypeScript");
 console.log(msg);
+//# sourceMappingURL=index.js.map
